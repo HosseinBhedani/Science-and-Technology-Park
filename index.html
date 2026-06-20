@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bot cod/cdn.jsdelivr.net_npm_bootstrap@5.3.1_dist_css_bootstrap.min.css">
+    <link rel="stylesheet" href="jquery/jquery-3.7.1.js">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- start nav  -->
+    <nav class="py-2 d-lg-block d-none ">
+        <div class="container">
+            <div id="navTop" class="nav-top d-flex justify-content-between align-items-center">
+                <div class="d-flex">
+                    <div class="dropdown">
+                        <button type="button"
+                            class="btn bg-transparent text-white dropdown-toggle d-flex justify-content-center align-items-center"
+                            data-bs-toggle="dropdown">
+                            EN
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Farsi</a></li>
+                            <li><a class="dropdown-item" href="#">english</a></li>
+                        </ul>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center">
+                        <div class="nav-search d-flex justify-content-center align-items-center rounded-2"
+                            id="searchBox">
+                            <i class="bi bi-search text-white"></i>
+                            <input type="text" id="searchInput" placeholder="جستجو">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="text-white">چهارشنبه - ۱۵ اسفند ۱۴۰۳</span>
+                </div>
+            </div>
+            <div id="navBottom" class="nav-bottom">
+                <div class="container bg-white py-2 my-2 pb-0 rounded d-flex justify-content-between position-relative">
+                    <button class="btn nav-button rounded-5 mb-2 ms-1 d-flex align-items-center">
+                        <i class="bi bi-box-arrow-in-right text-white fs-6 pe-1"></i>
+                        <span class="text-white">ورود شرکت‌ها</span>
+                    </button>
+                    <ul class="nav me-5">
+                        <li class="nav-item hover-items"><a
+                                class="nav-link hover-items-text text-decoration-none text-black" href="">ارتباط با
+                                ما</a>
+                        </li>
+                        <li class="nav-item hover-items"><a
+                                class="nav-link hover-items-text text-decoration-none text-black" href="">راهنمای
+                                تلفن</a>
+                        </li>
+                        <li class="nav-item hover-items"><a
+                                class="nav-link hover-items-text text-decoration-none text-black" href="">آیین نامه
+                                ها</a>
+                        </li>
+                    </ul>
+                    <a href="" class="nav-img-box position-absolute">
+                        <img src="images/nav-img.png" class="nav-img" alt="">
+                    </a>
+                    <ul class="nav">
+                        <li class="nav-item hover-items">
+                            <div class="dropdown">
+                                <button type="button"
+                                    class="hover-items-text btn bg-transparent text-black d-flex justify-content-center align-items-center"
+                                    data-bs-toggle="dropdown">
+                                    <i class="bi bi-caret-down-fill"></i>
+                                    <span>فرم ها</span>
+                                </button>
+                                <ul class="dropdown-menu text-end">
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item hover-items"><a
+                                class="hover-items-text nav-link text-decoration-none text-black" href="">میز خدمت</a>
+                        </li>
+                        <li class="nav-item hover-items">
+                            <div class="dropdown">
+                                <button type="button"
+                                    class="hover-items-text btn bg-transparent text-black d-flex justify-content-center align-items-center"
+                                    data-bs-toggle="dropdown">
+                                    <i class="bi bi-caret-down-fill"></i>
+                                    <span>مراکز رشد</span>
+                                </button>
+                                <ul class="dropdown-menu text-end">
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item hover-items">
+                            <div class="dropdown">
+                                <button type="button"
+                                    class="btn hover-items-text bg-transparent text-black d-flex justify-content-center align-items-center"
+                                    data-bs-toggle="dropdown">
+                                    <i class="bi bi-caret-down-fill"></i>
+                                    <span>آشنایی با پارک</span>
+                                </button>
+                                <ul class="dropdown-menu text-end">
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                    <li><a class="dropdown-item" href="#">عنوان لینک</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item hover-items"><a
+                                class="nav-link hover-items-text text-decoration-none text-black" href="">صفحه اصلی</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <nav class="nav-sm py-3 d-block d-lg-none">
+        <div class="container">
+            <div id="navTopsm" class="nav-top-sm d-flex justify-content-between align-items-center">
+                <div class="d-flex">
+                    <div class="dropdown">
+                        <button type="button"
+                            class="btn bg-transparent text-white dropdown-toggle d-flex justify-content-center align-items-center"
+                            data-bs-toggle="dropdown">
+                            EN
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Farsi</a></li>
+                            <li><a class="dropdown-item" href="#">english</a></li>
+                        </ul>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center">
+                        <div class="nav-search-sm d-flex justify-content-center align-items-center rounded-2"
+                            id="searchBoxsm">
+                            <i class="bi bi-search text-white"></i>
+                            <input type="text" id="searchInputsm" placeholder="جستجو">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="text-white text-navtop-sm">چهارشنبه - ۱۵ اسفند ۱۴۰۳</span>
+                </div>
+            </div>
+            <div id="navBottomsm" class="nav-bottom-sm">
+                <div class=" bg-white my-1 rounded d-flex justify-content-between position-relative px-0">
+                    <button class="btn nav-button rounded-5 mb-2 ms-1 mt-2 d-flex align-items-center">
+                        <i class="bi bi-box-arrow-in-right text-white pe-1"></i>
+                        <span class="text-white text-navbottom-button">ورود شرکت‌ها</span>
+                    </button>
+                    <a href="" class="nav-img-box-sm position-absolute">
+                        <img src="images/nav-img.png" class="nav-img-sm" alt="">
+                    </a>
+                    <button class="btn d-flex justify-content-center align-items-center mx-2" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#demo">
+                        <i class="bi bi-list fs-5 text-black"></i>
+                    </button>
+                    <div class="offcanvas offcanvas-end" id="demo">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                        </div>
+                        <div class="offcanvas-body" dir="rtl">
+                            <ul class="list-unstyled">
+                                <li class="">
+                                    <a href="" class="text-decoration-none pe-2 text-black fw-bold">صفحه اصلی</a>
+                                </li>
+                                <hr>
+                                <li class="">
+                                    <a class="btn  d-flex justify-content-between" data-bs-toggle="collapse"
+                                        href="#collapse1" role="button" aria-expanded="false"
+                                        aria-controls="collapseExample">
+                                        <span class=" fw-bold">آشنایی با پارک</span>
+                                        <i class="bi bi-caret-down-fill"></i>
+                                    </a>
+                                    <div class="collapse" id="collapse1">
+                                        <div class="card card-body">
+                                            <ul class="list-unstyled">
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a class="btn  d-flex justify-content-between" data-bs-toggle="collapse"
+                                        href="#collapse2" role="button" aria-expanded="false"
+                                        aria-controls="collapseExample">
+                                        <span class=" fw-bold">مراکز رشد</span>
+                                        <i class="bi bi-caret-down-fill"></i>
+                                    </a>
+                                    <div class="collapse" id="collapse2">
+                                        <div class="card card-body">
+                                            <ul class="list-unstyled">
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a href="" class="text-decoration-none pe-2 text-black fw-bold">میز خدمت</a>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a href="" class="text-decoration-none pe-2 text-black fw-bold">راهنمای تلفن</a>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a class="btn  d-flex justify-content-between" data-bs-toggle="collapse"
+                                        href="#collapse3" role="button" aria-expanded="false"
+                                        aria-controls="collapseExample">
+                                        <span class=" fw-bold">فرم ها</span>
+                                        <i class="bi bi-caret-down-fill"></i>
+                                    </a>
+                                    <div class="collapse" id="collapse3">
+                                        <div class="card card-body">
+                                            <ul class="list-unstyled">
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                                <hr>
+                                                <li><a href="" class="text-decoration-none text-black">عنوان لینک</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a href="" class="text-decoration-none pe-2 text-black fw-bold">آیین نامه ها</a>
+                                </li>
+                                <hr>
+                                <li>
+                                    <a href="" class="text-decoration-none pe-2 text-black fw-bold">ارتباط با ما</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav  -->
+    <!-- start slider -->
+    <header class=" slider-section pb-5 d-lg-block d-none">
+        <div class="container">
+            <!-- Carousel -->
+            <div id="slider-section" class="carousel slide py-5 position-relative" data-bs-ride="carousel">
+                <!-- Indicators/dots -->
+                <div class="carousel-indicators slider-indicators position-absolute">
+                    <button type="button" data-bs-target="#slider-section" data-bs-slide-to="0"
+                        class="active "></button>
+                    <button type="button" data-bs-target="#slider-section" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#slider-section" data-bs-slide-to="2"></button>
+                </div>
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item header-slider active">
+                        <div class="row">
+                            <div class="col-12 col-md-5">
+                                <img src="images/slider-img1.png" class="header-slider-img" alt="">
+                            </div>
+                            <div class="col-12 col-md-7">
+                                <div class="my-4 text-end  slider_item ms-5 position-relative py-4 pe-4 ps-5">
+                                    <span class="fs-4 text-white">برگزاری کمیته اقتصاد</span>
+                                    <span class=" fs-4 Color-writing">دانش بنیان قائنات</span>
+                                    <p class="fs-6 py-2 text-white">برگزاری کمیته اقتصاد دانش بنیان قائنات با حضور دکتر
+                                        اسحاقی نماینده شهرستان های قائنات و زیرکوه در مجلس شورای اسلامی برگزاری کمیته
+                                        اقتصاد دانش بنیان قائنات با حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه
+                                        در مجلس شورای اسلامی
+                                    </p>
+                                    <button class="btn slider-btn rounded-3">
+                                        <div class="d-flex py-0">
+                                            <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                            <span class="fs-6">مطالعه خبر</span>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item header-slider">
+                        <div class="row">
+                            <div class="col-12 col-md-5">
+                                <img src="images/slider-img2.png" class="header-slider-img" alt="">
+                            </div>
+                            <div class="col-12 col-md-7">
+                                <div class="my-4 text-end  slider_item ms-5  py-4 pe-4 ps-5">
+                                    <span class="fs-4 Color-writing">پارک علم و فناوری</span>
+                                    <span class=" fs-4 text-white">خراسان جنوبی</span>
+                                    <p class="fs-6 py-2 text-white">پارک های علم و فناوری به عنوان یکی از نهادهای
+                                        اجتماعی و حلقه ای از زنجیره توسعه اقتصادی مبتنی برفناوری، امروزه مورد توجه
+                                        بسیاری از کشورهای جهان واقع شده است. پارک علم و فناوری وابسته به وزارت علوم،
+                                        تحقیقات و فناوری هم در این راستا و با توجه به امکانات بالقوه استعداد مطلوبی که
+                                        در زمینه های مختلف اقتصادی دارد در جهت تحقق آرمان توسعه علمی و بین المللی در سال
+                                        1390 راه اندازی و شروع به فعالیت نموده است. ایجاد چشمه های فناوری و تسهیل فرایند
+                                        جذب، ارتقا، و انتشار آن برای تحقق محصولات در عرصه تولید صنعتی از جمله اهداف کلان
+                                        پارک علم و فناوری خراسان جنوبی می باشد.
+                                    </p>
+                                    <button class="btn slider-btn rounded-3">
+                                        <div class="d-flex py-0">
+                                            <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                            <span class="fs-6">مطالعه خبر</span>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item header-slider">
+                        <div class="row">
+                            <div class="col-12 col-md-5">
+                                <img src="images/slider-img1.png" class="header-slider-img" alt="">
+                            </div>
+                            <div class="col-12 col-md-7">
+                                <div class="my-4 text-end slider_item ms-5  py-4 pe-4 ps-5">
+                                    <span class="fs-4 Color-writing">پارک علم و فناوری</span>
+                                    <span class=" fs-4 text-white">خراسان جنوبی</span>
+                                    <p class="fs-6 py-2 text-white">پارک های علم و فناوری به عنوان یکی از نهادهای
+                                        اجتماعی و حلقه ای از زنجیره توسعه اقتصادی مبتنی برفناوری، امروزه مورد توجه
+                                        بسیاری از کشورهای جهان واقع شده است. پارک علم و فناوری وابسته به وزارت علوم،
+                                        تحقیقات و فناوری هم در این راستا و با توجه به امکانات بالقوه استعداد مطلوبی که
+                                        در زمینه های مختلف اقتصادی دارد در جهت تحقق آرمان توسعه علمی و بین المللی در سال
+                                        1390 راه اندازی و شروع به فعالیت نموده است. ایجاد چشمه های فناوری و تسهیل فرایند
+                                        جذب، ارتقا، و انتشار آن برای تحقق محصولات در عرصه تولید صنعتی از جمله اهداف کلان
+                                        پارک علم و فناوری خراسان جنوبی می باشد.
+                                    </p>
+                                    <button class="btn slider-btn rounded-3">
+                                        <div class="d-flex py-0">
+                                            <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                            <span class="fs-6">مطالعه خبر</span>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <header class=" slider-section d-lg-none d-block">
+        <div class="container">
+            <!-- Carousel -->
+            <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- Indicators/dots -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                </div>
+
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner" dir="rtl">
+                    <div class="carousel-item header-slider-sm active">
+                        <div>
+                            <div>
+                                <span class="fs-5 text-white">برگزاری کمیته اقتصاد</span>
+                                <span class="fs-5 Color-writing">دانش بنیان قائنات</span>
+                            </div>
+                            <p class="text-white small py-2 title-slider-text">برگزاری کمیته اقتصاد دانش بنیان قائنات با
+                                حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه در مجلس شورای اسلامی برگزاری کمیته
+                                اقتصاد دانش بنیان قائنات با حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه </p>
+                            <button class="btn slider-btn rounded-3">
+                                <div class="d-flex py-0">
+                                    <span class="fs-6">مطالعه خبر</span>
+                                    <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="carousel-item header-slider-sm">
+                        <div>
+                            <div>
+                                <span class="fs-5 text-white">برگزاری کمیته اقتصاد</span>
+                                <span class="fs-5 Color-writing">دانش بنیان قائنات</span>
+                            </div>
+                            <p class="text-white small py-2 title-slider-text">برگزاری کمیته اقتصاد دانش بنیان قائنات با
+                                حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه در مجلس شورای اسلامی برگزاری کمیته
+                                اقتصاد دانش بنیان قائنات با حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه </p>
+                            <button class="btn slider-btn rounded-3">
+                                <div class="d-flex py-0">
+                                    <span class="fs-6">مطالعه خبر</span>
+                                    <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="carousel-item header-slider-sm">
+                        <div>
+                            <div>
+                                <span class="fs-5 text-white">برگزاری کمیته اقتصاد</span>
+                                <span class="fs-5 Color-writing">دانش بنیان قائنات</span>
+                            </div>
+                            <p class="text-white small py-2 title-slider-text">برگزاری کمیته اقتصاد دانش بنیان قائنات با
+                                حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه در مجلس شورای اسلامی برگزاری کمیته
+                                اقتصاد دانش بنیان قائنات با حضور دکتر اسحاقی نماینده شهرستان های قائنات و زیرکوه </p>
+                            <button class="btn slider-btn rounded-3">
+                                <div class="d-flex py-0">
+                                    <span class="fs-6">مطالعه خبر</span>
+                                    <i class="bi bi-arrow-left-circle fs-6 ms-2 pe-2"></i>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- end slider  -->
+    <!-- start animated text -->
+    <section class="animated-section position-relative d-lg-block d-none">
+        <div class="scrolling-container">
+            <div class="scrolling-text d-flex py-3">
+                <span class="text-white px-3">ماموریت های مرکز رشد واحدهای فناور قاین در جهت رسیدن به توسعه علمی وفناوری
+                    شهرستان ومنطقه عبارتند از:تامین فضای لازم جهت شروع واحدهای فناور و شرکت های دانش بنیان ـ
+                    تسریع</span>
+                <div class="animated-title">
+                    <span class="">تازه ترین اطلاعیه ها</span>
+                    <i class="bi bi-patch-exclamation fs-5"></i>
+                </div>
+            </div>
+        </div>
+        <div class="animated-close rounded-5 d-flex justify-content-center align-items-center position-absolute">
+            <a href=""><i class="bi bi-x-circle text-white fs-4"></i></a>
+        </div>
+    </section>
+    <section class="animated-section position-relative d-lg-none d-block py-3">
+        <div class="scrolling-container-sm">
+            <div class="scrolling-text-sm">
+                <span class="text-white px-3">
+                    ماموریت‌های مرکز رشد واحدهای فناور قاین در جهت رسیدن به توسعه علمی و فناوری شهرستان و منطقه عبارتند
+                    از: تأمین فضای لازم جهت شروع واحدهای فناور و شرکت‌های دانش‌بنیان ـ تسریع
+                </span>
+                <div class="animated-title">
+                    <span>تازه‌ترین اطلاعیه‌ها</span>
+                    <i class="bi bi-patch-exclamation fs-5"></i>
+                </div>
+            </div>
+        </div>
+        <div class="animated-close-sm rounded-5 d-flex justify-content-center align-items-center position-absolute">
+            <a href=""><i class="bi bi-x-circle text-white fs-4"></i></a>
+        </div>
+    </section>
+    <!-- end animated text -->
+    <!-- start statistics -->
+    <section class="py-lg-5 py-1">
+        <div class="container py-5">
+            <!-- Carousel -->
+            <div id="statisticsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/money-recive.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon title-color"></i>98،051،159</span>
+                                    <span class="fs-6 pb-3 text-center">گردش مالی شرکت ها (م ر)</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/vecteezy_dimensions.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon title-color"></i>1500</span>
+                                    <span class="fs-6 pb-3 text-center">متر مربع مساحت در اختیار شرکت ها</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/teamwork.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon title-color"></i>2000</span>
+                                    <span class="fs-6 pb-3 text-center">کارکنان شرکت های مستقر</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/strategy-brainstorm.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon title-color"></i>200</span>
+                                    <span class="fs-6 pb-3 text-center">شرکت های دانش بنیان فن آور</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/money-recive.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon"></i>98،051،159</span>
+                                    <span class="fs-6 pb-3 text-center">گردش مالی شرکت ها (م ر)</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/vecteezy_dimensions.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon"></i>1500</span>
+                                    <span class="fs-6 pb-3 text-center">متر مربع مساحت در اختیار شرکت ها</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column  align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/teamwork.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon"></i>2000</span>
+                                    <span class="fs-6 pb-3 text-center">کارکنان شرکت های مستقر</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <div
+                                    class="pt-3 d-flex flex-column align-items-center statistics-hover-box my-2 rounded-1">
+                                    <img src="images/strategy-brainstorm.png" class="statistics-img" alt="">
+                                    <span class="fs-5 fw-bold d-block"><i
+                                            class="bi bi-plus statistics-icon"></i>200</span>
+                                    <span class="fs-6 pb-3 text-center">شرکت های دانش بنیان فن آور</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end statistics -->
+    <!-- start News -->
+    <section class="d-lg-block d-none">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-6 px-1">
+                    <div class="">
+                        <div class="d-flex justify-content-between">
+                            <a href="" class="my-1 text-decoration-none text-black">
+                                <i class="bi bi-arrow-left"></i>
+                                <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                            </a>
+                            <div class="d-flex">
+                                <div class="colored-line mt-3 me-2"></div>
+                                <span class="fs-5 fw-bold title-color">اخبار مراکز</span>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column justify-content-between">
+                            <a href="" class="row  text-decoration-none text-black news-box rounded px-0 bg-white">
+                                <!-- ستون متن (سمت چپ) -->
+                                <div class="col-md-8 text-col">
+                                    <div class="">
+                                        <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی
+                                            برگزاری
+                                            کارگروه<br> مشورتی تخصصی صنعت و انرژی در دفتر ...</p>
+                                        <div class="d-flex justify-content-between">
+                                            <div
+                                                class="city-box d-flex  justify-content-center align-items-center rounded">
+                                                طبس
+                                            </div>
+                                            <div class="pt-1">
+                                                <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                                <i class="bi bi-calendar4-week"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- ستون تصویر (سمت راست) -->
+                                <div class="col-md-4 image-col">
+                                    <div class="px-4">
+                                        <img src="images/news1.png" alt="جلسه گروهی">
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="row  my-3 text-decoration-none text-black news-box rounded bg-white">
+                                <!-- ستون متن (سمت چپ) -->
+                                <div class="col-md-8 text-col">
+                                    <div class="">
+                                        <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی
+                                            برگزاری<br>
+                                            کارگروه مشورتی
+                                        </p>
+                                        <div class="d-flex justify-content-between">
+                                            <div
+                                                class="city-box d-flex  justify-content-center align-items-center rounded">
+                                                فردوس
+                                            </div>
+                                            <div class="pt-1">
+                                                <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                                <i class="bi bi-calendar4-week"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- ستون تصویر (سمت راست) -->
+                                <div class="col-md-4 image-col">
+                                    <div class="px-4">
+                                        <img src="images/news2.png" alt="جلسه گروهی">
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="row my-1 text-decoration-none text-black news-box rounded bg-white">
+                                <!-- ستون متن (سمت چپ) -->
+                                <div class="col-md-8 text-col">
+                                    <div class="">
+                                        <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی
+                                            برگزاری
+                                            کارگروه<br> مشورتی تخصصی صنعت و ...</p>
+                                        <div class="d-flex justify-content-between">
+                                            <div
+                                                class="city-box d-flex  justify-content-center align-items-center rounded">
+                                                قاین
+                                            </div>
+                                            <div class="pt-1">
+                                                <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                                <i class="bi bi-calendar4-week"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- ستون تصویر (سمت راست) -->
+                                <div class="col-md-4 image-col">
+                                    <div class="px-4">
+                                        <img src="images/news3.png" alt="جلسه گروهی">
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div>
+                        <div class="d-flex justify-content-between">
+                            <div class="d-flex">
+                                <a href=""
+                                    class="my-1 text-decoration-none text-black news-slider rounded d-inline-block d-flex justify-content-center align-items-center">
+                                    <i class="bi bi-arrow-left"></i>
+                                </a>
+                                <a href=""
+                                    class="mx-2 my-1 text-decoration-none text-black news-slider rounded d-inline-block d-flex justify-content-center align-items-center">
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                            <div class="d-flex">
+                                <div class="colored-line mt-3 me-2"></div>
+                                <span class="fs-5 fw-bold">اخبار برگزیده</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class=" news-slider-box position-relative">
+                        <img src="images/news3.png" class="news-slider-img" alt="">
+                        <div class="position-absolute text-white slider-news-text" dir="rtl">
+                            <span class="d-block fw-bold fs-5">راه اندازی خانه خلاق شهرستان اسدیه در دستور کار</span>
+                            <span class="fs-6">به گزارش روابط عمومی و امور بین الملل پارک علم و فناوری خراسان جنوبی، طی
+                                ...</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="d-lg-none d-block">
+        <div class="container">
+            <div>
+                <div class="d-flex justify-content-between">
+                    <div class="d-flex">
+                        <a href="#"
+                            class="my-1 text-decoration-none text-black news-slider rounded d-inline-block d-flex justify-content-center align-items-center prev-btn">
+                            <i class="bi bi-arrow-left"></i>
+                        </a>
+                        <a href="#"
+                            class="mx-2 my-1 text-decoration-none text-black news-slider rounded d-inline-block d-flex justify-content-center align-items-center next-btn">
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="d-flex">
+                        <div class="colored-line-sm mt-3 me-2"></div>
+                        <span class="fs-5 fw-bold title-color">اخبار برگزیده</span>
+                    </div>
+                </div>
+                <a href="#" class="news-slider-box position-relative">
+                    <img src="images/news3.png" class="news-slider-img-sm rounded" alt="">
+                    <div class="position-absolute text-white slider-news-text-sm" dir="rtl">
+                        <span class="d-block fw-bold text-slider-top">راه اندازی خانه خلاق شهرستان اسدیه در دستور
+                            کار</span>
+                        <span class="text-slider-bottom">به گزارش روابط عمومی و امور بین الملل پارک علم و فناوری خراسان
+                            ...</span>
+                    </div>
+                </a>
+            </div>
+            <div class="py-5">
+                <div class="d-flex justify-content-between">
+                    <a href="" class="my-1 text-decoration-none text-black">
+                        <i class="bi bi-arrow-left"></i>
+                        <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                    </a>
+                    <div class="d-flex">
+                        <div class="colored-line-sm mt-3 me-2"></div>
+                        <span class="fs-5 fw-bold title-color">اخبار مراکز</span>
+                    </div>
+                </div>
+                <div class="d-flex flex-column justify-content-between container py-3">
+                    <!-- خبر اول -->
+                    <a href="" class="row text-decoration-none text-black news-box rounded px-0 bg-white">
+                        <!-- ستون متن (سمت چپ) -->
+                        <div class="col-8 text-col px-0">
+                            <div class="px-2">
+                                <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی برگزاری
+                                    مشورتی ...
+                                </p>
+                                <div class="d-flex justify-content-between">
+                                    <div class="city-box d-flex justify-content-center align-items-center rounded">
+                                        طبس
+                                    </div>
+                                    <div class="pt-1 pb-2">
+                                        <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                        <i class="bi bi-calendar4-week"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ستون تصویر (سمت راست) -->
+                        <div class="col-4 image-col px-0">
+                            <div class="news-img-sm">
+                                <img src="images/news1.png" alt="جلسه گروهی" class="news-img-sm rounded-end">
+                            </div>
+                        </div>
+                    </a>
+                    <!-- خبر دوم -->
+                    <a href="" class="row text-decoration-none text-black news-box rounded px-0 my-2 bg-white">
+                        <!-- ستون متن (سمت چپ) -->
+                        <div class="col-8 text-col px-0">
+                            <div class="px-2">
+                                <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی برگزاری
+                                    مشورتی</p>
+                                <div class="d-flex justify-content-between">
+                                    <div class="city-box d-flex justify-content-center align-items-center rounded">
+                                        فردوس
+                                    </div>
+                                    <div class="pt-1 pb-2">
+                                        <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                        <i class="bi bi-calendar4-week"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ستون تصویر (سمت راست) -->
+                        <div class="col-4 image-col px-0">
+                            <div class="news-img-sm">
+                                <img src="images/news2.png" alt="جلسه گروهی" class="news-img-sm rounded-end">
+                            </div>
+                        </div>
+                    </a>
+                    <!-- خبر سوم -->
+                    <a href="" class="row text-decoration-none text-black news-box rounded px-0 my-1 bg-white">
+                        <!-- ستون متن (سمت چپ) -->
+                        <div class="col-8 text-col px-0">
+                            <div class="px-2">
+                                <p class="py-1 title-color" dir="rtl">برگزاری کارگروه مشورتی تخصصی صنعت و انرژی برگزاری
+                                    مشورتی ...
+                                </p>
+                                <div class="d-flex justify-content-between">
+                                    <div class="city-box d-flex justify-content-center align-items-center rounded">
+                                        قاین
+                                    </div>
+                                    <div class="pt-1 pb-2">
+                                        <span dir="rtl">۱۶ بهمن ۱۴۰۳</span>
+                                        <i class="bi bi-calendar4-week"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ستون تصویر (سمت راست) -->
+                        <div class="col-4 image-col px-0">
+                            <div class="news-img-sm">
+                                <img src="images/news3.png" alt="جلسه گروهی" class="news-img-sm rounded-end">
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end News -->
+    <!-- start services -->
+    <section class="my-lg-5 my-3 d-lg-block ">
+        <div class="container">
+            <div class="sec-top d-flex justify-content-end">
+                <div class="colored-line mt-3 me-2 d-lg-block d-none"></div>
+                <div class="colored-line-sm mt-3 me-2 d-lg-none d-block"></div>
+                <span class="fw-bold fs-5 title-color">میز خدمت الکترونیک</span>
+            </div>
+            <div class="row py-3">
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 position-relative rounded text-decoration-none text-black py-lg-2 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/elearning-learning-online-book-computer-svgrepo-com 1 (1).png"
+                                class="img-services" alt="">
+                        </div>
+                        <span class="title-color">تمدید دوره واحد فناور</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 position-relative rounded text-decoration-none text-black py-lg-2 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/technology-svgrepo-com 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">پذیرش واحد های فناورانه</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 position-relative rounded text-decoration-none text-black py-lg-2 pt-1 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/position-on-map-svgrepo-com 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">اطلاعات جغرافیایی</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/checklist-svgrepo-com (1) 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">پیشنهادها</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box pt-lg-1">
+                            <img src="images/elearning-learning-online-book-computer-svgrepo-com 1 (2).png"
+                                class="img-services" alt="">
+                        </div>
+                        <span class="title-color">آموزش</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pb-lg-3  pt-1 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box pt-3 pt-lg-">
+                            <img src="images/Mask group.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color pb-lg-1">ارسال و پیگیری نامه</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pt-lg-0 pt-1 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box  pt-3 pt-lg-0">
+                            <img src="images/elearning-learning-online-book-computer-svgrepo-com 1.png"
+                                class="img-services" alt="">
+                        </div>
+                        <span class="title-color">درخواست کارت پرسنلی</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a hreflg-=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/board-svgrepo-com 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">درخواست تابلو</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pt-1 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box pt-3">
+                            <img src="images/elearning-learning-online-book-computer-svgrepo-com 1 (3).png"
+                                class="img-services" alt="">
+                        </div>
+                        <span class="title-color pb-lg-3">رزرو سالن جلسات</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pt-lg-4 pb-lg-3 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box">
+                            <img src="images/Mask group (1).png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color pb-lg-0">عودت فضا</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pt-1 pt-lg-4 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box pt-3 pt-lg-0">
+                            <img src="images/endpoint-displacement-svgrepo-com 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">تخصیص و جابجایی فضا</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+                <div class="col-4 col-lg-2 text-center">
+                    <a href=""
+                        class=" services-box h-100 rounded position-relative text-decoration-none text-black py-lg-2 pt-1 pt-lg-4 d-flex flex-column justify-content-center align-items-center">
+                        <div class="img-services-box pt-3 pt-lg-0">
+                            <img src="images/job-search-svgrepo-com 1.png" class="img-services" alt="">
+                        </div>
+                        <span class="title-color">فرصت های شغلی</span>
+                        <div class="Semicircular-box position-absolute"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end services -->
+    <!-- start city centers -->
+    <section class="city-center d-lg-block">
+        <div class="container">
+            <div class="sec-top d-flex justify-content-end py-5 pb-3">
+                <div class="colored-line mt-3 me-2 d-lg-block d-none"></div>
+                <div class="colored-line-sm mt-3 me-2 d-lg-none d-block"></div>
+                <span class="fw-bold fs-5 text-white">مراکز علوم و فناوری</span>
+            </div>
+            <div class="row py-3 pb-4">
+                <div class="col-12 col-lg-3 my-lg-0 my-1">
+                    <a href=""
+                        class="bg-white city-center-box text-decoration-none text-black rounded d-flex justify-content-center align-items-center">
+                        <span class="h5 pe-3 pt-3 d-lg-block d-none title-color" dir="rtl">مرکز رشد واحد های فناور
+                            طبس</span>
+                        <span class="h6 pe-3 pt-3 d-lg-none d-block title-color" dir="rtl">مرکز رشد واحد های فناور
+                            طبس</span>
+                        <img src="images/Untitled-1 2 (1).png" class="city-center-img d-lg-block d-none" alt="">
+                        <img src="images/Untitled-1 2 (1).png" class="city-center-img-sm d-lg-none d-block" alt="">
+                    </a>
+                </div>
+                <div class="col-12 col-lg-3 my-lg-0 my-1">
+                    <a href=""
+                        class="bg-white city-center-box text-decoration-none text-black rounded d-flex justify-content-center align-items-center">
+                        <span class="h5 pe-3 pt-3 d-lg-block d-none title-color" dir="rtl">مرکز رشد واحد های فناور
+                            قاین</span>
+                        <span class="h6 pe-3 pt-3 d-lg-none d-block title-color" dir="rtl">مرکز رشد واحد های فناور
+                            قاین</span>
+                        <img src="images/Untitled-1 3.png" class="city-center-img d-lg-block d-none" alt="">
+                        <img src="images/Untitled-1 3.png" class="city-center-img-sm d-lg-none d-block" alt="">
+                    </a>
+                </div>
+                <div class="col-12 col-lg-3 my-lg-0 my-1">
+                    <a href=""
+                        class="bg-white city-center-box text-decoration-none text-black rounded d-flex justify-content-center align-items-center">
+                        <span class="h5 pe-3 pt-3 d-lg-block d-none title-color" dir="rtl">مرکز رشد واحد های فناور
+                            فردوس</span>
+                        <span class="h6 pe-3 pt-3 d-lg-none d-block title-color" dir="rtl">مرکز رشد واحد های فناور
+                            فردوس</span>
+                        <img src="images/Untitled-1 1.png" class="city-center-img d-lg-block d-none" alt="">
+                        <img src="images/Untitled-1 1.png" class="city-center-img-sm d-lg-none d-block" alt="">
+                    </a>
+                </div>
+                <div class="col-12 col-lg-3 my-lg-0 my-1">
+                    <a href=""
+                        class="bg-white city-center-box text-decoration-none text-black rounded d-flex justify-content-center align-items-center">
+                        <span class="h5 pe-3 pt-3 d-lg-block d-none title-color" dir="rtl">مرکز رشد واحد های فناور
+                            پارک</span>
+                        <span class="h6 pe-3 pt-3 d-lg-none d-block title-color" dir="rtl">مرکز رشد واحد های فناور
+                            پارک</span>
+                        <img src="images/Untitled-1 2.png" class="city-center-img d-lg-block d-none" alt="">
+                        <img src="images/Untitled-1 2.png" class="city-center-img-sm d-lg-none d-block" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end city centers -->
+    <!-- start notifications -->
+    <section class="py-5 d-lg-block d-none">
+        <div class="container py-5">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line mt-3 me-2"></div>
+                    <span class="fw-bold fs-5 title-color">اطلاعیه ها</span>
+                </div>
+            </div>
+            <div class="row py-3">
+                <div class="col-3 ">
+                    <a href="" class="card text-decoration-none notifications-box h-100">
+                        <img class="card-img-top" src="images/image (8).png" alt="Card image notifications-img-sm">
+                        <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                            <span class="card-title fs-6 fw-bold title-color">برای شرکت‌های دانش‌بنیان و فناور</span>
+                            <div class="d-flex justify-content-between  mt-5 pb-1">
+                                <span class=" title-color fw-bold">زمان رویداد:</span>
+                                <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                            </div>
+                            <div class="Timeout-box pt-3 pb-3 mt-3 rounded d-flex justify-content-between">
+                                <div class="fw-bold px-1 d-flex justify-content-center align-items-center">
+                                    <i class="bi bi-stopwatch text-danger fs-5 d-inline-block"></i>
+                                    <span class=" text-danger">اتمام زمان رویداد</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-3">
+                    <a href="" class="card text-decoration-none notifications-box h-100 notifications-img-sm">
+                        <img class="card-img-top" src="images/image (7).png" alt="Card image">
+                        <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                            <span class="card-title fs-6 fw-bold title-color">دوره آموزشی روابط کار و قوانین بیمه تأمین
+                                اجتماعی</span>
+                            <div class="d-flex justify-content-between mt-3">
+                                <span class=" title-color fw-bold">زمان رویداد:</span>
+                                <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                            </div>
+                            <div class="timeremaining-box py-2 mt-3 rounded d-flex justify-content-between">
+                                <div class="fw-bold px-1 d-flex justify-content-center align-items-center text-success">
+                                    <i class="bi bi-stopwatch fs-5 d-inline-block"></i>
+                                    <span class="">زمان باقی مانده</span>
+                                </div>
+                                <div class="d-flex text-secondary">
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 px-1 ">
+                                        <span class="">21</span>
+                                        <span class="">ثانیه</span>
+                                    </div>
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 ">
+                                        <span class="">08</span>
+                                        <span class="">دقیقه</span>
+                                    </div>
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 ">
+                                        <span class="">12</span>
+                                        <span class="">ساعت</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-3">
+                    <a href="" class="card text-decoration-none notifications-box h-100">
+                        <img class="card-img-top" src="images/image (6).png" alt="Card image notifications-img-sm">
+                        <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                            <span class="card-title fs-6 fw-bold title-color">رویداد ملی استارتاپ ویکند تخصصی زرناب
+                                (زرشک)</span>
+                            <div class="d-flex justify-content-between  mt-3">
+                                <span class="title-color fw-bold">زمان رویداد:</span>
+                                <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                            </div>
+                            <div class="Timeout-box pt-3 pb-3 mt-3 rounded d-flex justify-content-between">
+                                <div class="fw-bold px-1 d-flex justify-content-center align-items-center">
+                                    <i class="bi bi-stopwatch text-danger fs-5 d-inline-block"></i>
+                                    <span class=" text-danger">اتمام زمان رویداد</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-3">
+                    <a href="" class="card text-decoration-none notifications-box h-100 notifications-img-sm">
+                        <img class="card-img-top" src="images/image (5).png" alt="Card image">
+                        <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                            <span class="card-title fs-6 fw-bold title-color">کارگاه اعتبار مالیاتی تحقیق و توسعه</span>
+                            <div class="d-flex justify-content-between  title-color mt-5 pb-1">
+                                <span class="title-color fw-bold">زمان رویداد:</span>
+                                <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                            </div>
+                            <div class="timeremaining-box py-2 mt-3 rounded d-flex justify-content-between">
+                                <div class="fw-bold px-1 d-flex justify-content-center align-items-center text-success">
+                                    <i class="bi bi-stopwatch fs-5 d-inline-block"></i>
+                                    <span class="">زمان باقی مانده</span>
+                                </div>
+                                <div class="d-flex text-secondary">
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 px-1">
+                                        <span>21</span>
+                                        <span>ثانیه</span>
+                                    </div>
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1">
+                                        <span>08</span>
+                                        <span>دقیقه</span>
+                                    </div>
+                                    <div
+                                        class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1">
+                                        <span>12</span>
+                                        <span>ساعت</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 d-lg-none d-block">
+        <div class="container py-5">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line mt-3 me-2"></div>
+                    <span class="fw-bold fs-5 title-color">اطلاعیه ها</span>
+                </div>
+            </div>
+            <!-- Carousel -->
+            <div id="demo" class="carousel slide pt-3" data-bs-ride="carousel">
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-12 ">
+                                <a href="" class="card text-decoration-none notifications-box-sm h-100">
+                                    <img class="card-img-top" src="images/image (8).png" alt="Card image notifications-img-sm">
+                                    <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                                        <span class="card-title fs-6 fw-bold title-color">برای شرکت‌های دانش‌بنیان و فناور</span>
+                                        <div class="d-flex justify-content-between  mt-3">
+                                            <span class=" title-color fw-bold">زمان رویداد:</span>
+                                            <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                                        </div>
+                                        <div class="Timeout-box pt-3 pb-3 mt-3 rounded d-flex justify-content-between">
+                                            <div class="fw-bold px-1 d-flex justify-content-center align-items-center">
+                                                <i class="bi bi-stopwatch text-danger fs-5 d-inline-block"></i>
+                                                <span class=" text-danger">اتمام زمان رویداد</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-12">
+                                <a href="" class="card text-decoration-none notifications-box-sm h-100 notifications-img-sm">
+                                    <img class="card-img-top" src="images/image (7).png" alt="Card image">
+                                    <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                                        <span class="card-title fs-6 fw-bold title-color">دوره آموزشی روابط کار و قوانین بیمه تأمین
+                                            اجتماعی</span>
+                                        <div class="d-flex justify-content-between mt-3">
+                                            <span class=" title-color fw-bold">زمان رویداد:</span>
+                                            <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                                        </div>
+                                        <div class="timeremaining-box py-2 mt-3 rounded d-flex justify-content-between">
+                                            <div class="fw-bold px-1 d-flex justify-content-center align-items-center text-success">
+                                                <i class="bi bi-stopwatch fs-5 d-inline-block"></i>
+                                                <span class="">زمان باقی مانده</span>
+                                            </div>
+                                            <div class="d-flex text-secondary">
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 px-1 ">
+                                                    <span class="">21</span>
+                                                    <span class="">ثانیه</span>
+                                                </div>
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 ">
+                                                    <span class="">08</span>
+                                                    <span class="">دقیقه</span>
+                                                </div>
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 ">
+                                                    <span class="">12</span>
+                                                    <span class="">ساعت</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-12">
+                                <a href="" class="card text-decoration-none notifications-box-sm h-100">
+                                    <img class="card-img-top" src="images/image (6).png" alt="Card image notifications-img-sm">
+                                    <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                                        <span class="card-title fs-6 fw-bold title-color">رویداد ملی استارتاپ ویکند تخصصی زرناب
+                                            (زرشک)</span>
+                                        <div class="d-flex justify-content-between  mt-3">
+                                            <span class="title-color fw-bold">زمان رویداد:</span>
+                                            <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                                        </div>
+                                        <div class="Timeout-box pt-3 pb-3 mt-3 rounded d-flex justify-content-between">
+                                            <div class="fw-bold px-1 d-flex justify-content-center align-items-center">
+                                                <i class="bi bi-stopwatch text-danger fs-5 d-inline-block"></i>
+                                                <span class=" text-danger">اتمام زمان رویداد</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-12">
+                                <a href="" class="card text-decoration-none notifications-box-sm h-100 notifications-img-sm">
+                                    <img class="card-img-top" src="images/image (5).png" alt="Card image">
+                                    <div class="card-body d-flex flex-column justify-content-between" dir="rtl">
+                                        <span class="card-title fs-6 fw-bold title-color">کارگاه اعتبار مالیاتی تحقیق و توسعه</span>
+                                        <div class="d-flex justify-content-between  title-color mt-3">
+                                            <span class="title-color fw-bold">زمان رویداد:</span>
+                                            <span class="text-secondary" dir="ltr">۱۴۰۳/۱۲/۱۱- ۱۳:۱۴</span>
+                                        </div>
+                                        <div class="timeremaining-box py-2 mt-3 rounded d-flex justify-content-between">
+                                            <div class="fw-bold px-1 d-flex justify-content-center align-items-center text-success">
+                                                <i class="bi bi-stopwatch fs-5 d-inline-block"></i>
+                                                <span class="">زمان باقی مانده</span>
+                                            </div>
+                                            <div class="d-flex text-secondary">
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1 px-1">
+                                                    <span>21</span>
+                                                    <span>ثانیه</span>
+                                                </div>
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1">
+                                                    <span>08</span>
+                                                    <span>دقیقه</span>
+                                                </div>
+                                                <div
+                                                    class="d-flex flex-column align-items-center justify-content-center bg-white rounded ms-1">
+                                                    <span>12</span>
+                                                    <span>ساعت</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end notifications -->
+    <!-- start image gallery -->
+    <section class="d-lg-block d-none">
+        <div class="container">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line mt-3 me-2"></div>
+                    <span class="fw-bold fs-5 title-color">گالری تصاویر</span>
+                </div>
+            </div>
+            <div class="row py-3">
+                <div class="col-3">
+                    <div class="row">
+                        <div class="col-lg-12 mb-3">
+                            <div class=" position-relative gallery-box rounded">
+                                <img src="images/image (1).png" class="img-fluid" alt="">
+                                <span class="text-white position-absolute gallery-small-text fw-bold d-flex">راه اندازی
+                                    خانه خلاق شهرستان اسدیه </span>
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <div class=" position-relative gallery-box rounded">
+                                <img src="images/image.png" class="img-fluid" alt="">
+                                <span class="text-white position-absolute gallery-small-text fw-bold d-flex">راه اندازی
+                                    خانه خلاق شهرستان اسدیه </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class=" position-relative gallery-box rounded">
+                        <img src="images/image (2).png" class="img-fluid" alt="">
+                        <span class="text-white position-absolute gallery-big-text fw-bold d-flex">راه اندازی خانه خلاق
+                            شهرستان اسدیه در دستور کار</span>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="row">
+                        <div class="col-12 mb-3">
+                            <div class=" position-relative gallery-box rounded">
+                                <img src="images/image (4).png" class="img-fluid" alt="">
+                                <span class="text-white position-absolute gallery-small-text fw-bold d-flex">راه اندازی
+                                    خانه خلاق شهرستان اسدیه در ...</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class=" position-relative gallery-box rounded">
+                                <img src="images/image (3).png" class="img-fluid" alt="">
+                                <span class="text-white position-absolute gallery-small-text fw-bold d-flex">راه اندازی
+                                    خانه خلاق </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="d-lg-none d-block">
+        <div class="container">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line-sm mt-3 me-2"></div>
+                    <span class="fw-bold fs-5  title-color">گالری تصاویر</span>
+                </div>
+            </div>
+            <div class="row py-3">
+                <div class="col-12 d-flex">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="position-relative">
+                                <img src="images/image (1).png" alt="" class="gallery-box img-fluid">
+                                <span class="gallery-small-text-sm position-absolute d-flex text-white">راه اندازی خانه
+                                    خلاق اسدیه ...</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="position-relative">
+                                <img src="images/image.png" alt="" class="gallery-box img-fluid">
+                                <span class="gallery-small-text-sm position-absolute d-flex text-white">راه اندازی خانه
+                                    خلاق </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 py-1">
+                    <div class=" position-relative gallery-box rounded">
+                        <img src="images/image (2).png" class="img-fluid" alt="">
+                        <span class="text-white position-absolute gallery-big-text-sm fw-bold d-flex">راه اندازی خانه
+                            خلاق
+                            شهرستان اسدیه در دستور کار</span>
+                    </div>
+                </div>
+                <div class="col-12 d-flex">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="position-relative">
+                                <img src="images/image (4).png" alt="" class="gallery-box img-fluid">
+                                <span class="gallery-small-text-sm position-absolute d-flex text-white">راه اندازی خانه
+                                    خلاق اسدیه ...</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="position-relative">
+                                <img src="images/image (3).png" alt="" class="gallery-box img-fluid">
+                                <span class="gallery-small-text-sm position-absolute d-flex text-white">راه اندازی خانه
+                                    خلاق </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end image gallery -->
+    <!-- start companies -->
+    <section class="py-5 d-lg-block d-none">
+        <div class="container py-5 pb-0">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line mt-3 me-2"></div>
+                    <span class="fw-bold fs-5 title-color">مشاهده شرکت ها</span>
+                </div>
+            </div>
+            <!-- Carousel -->
+            <div id="companiesCarousel" class="carousel slide py-3" data-bs-ride="carousel">
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies5.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">پیشگامان نگین صنایع ویرا</span>
+                                </a>
+                            </div>
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies4.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">کارگروه شرکت ها و موسسات داشن بنیان</span>
+                                </a>
+                            </div>
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies3.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">صندوق نوآوری و شکوفایی ریاست جمهوری</span>
+                                </a>
+                            </div>
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies1.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">شرکت ها و واحدهای فناور استان</span>
+                                </a>
+                            </div>
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies2.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">نرم افزار دانشجویار خاوران</span>
+                                </a>
+                            </div>
+                            <div class="col-2">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies5.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">صندوق پژوهش و فناوری غیردولتی خراسان جنوبی</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 d-lg-none d-block companies-sm">
+        <div class="container">
+            <div class="sec-top d-flex justify-content-between">
+                <a href="" class="my-1 text-decoration-none text-black">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="fs-6 fw-bold title-color">مشاهده همه</span>
+                </a>
+                <div class="d-flex">
+                    <div class="colored-line-sm mt-2 me-2"></div>
+                    <span class="fw-bold fs-6 title-color">مشاهده شرکت ها</span>
+                </div>
+            </div>
+            <!-- Carousel -->
+            <div id="companiesCarouselMobile" class="carousel slide py-3" data-bs-ride="carousel">
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies5.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">پیشگامان نگین صنایع ویرا</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies4.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">کارگروه شرکت ها و موسسات داشن بنیان</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies3.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">صندوق نوآوری و شکوفایی ریاست جمهوری</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies1.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">شرکت ها و واحدهای فناور استان</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies2.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">نرم افزار دانشجویار خاوران</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href=""
+                                    class="companies-box bg-white rounded text-center text-decoration-none text-black py-2 d-flex flex-column">
+                                    <div class="img-services-box">
+                                        <img src="images/companies5.png" class="img-companies" alt="">
+                                    </div>
+                                    <span class="pt-3">صندوق پژوهش و فناوری غیردولتی خراسان جنوبی</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end companies -->
+    <!-- start footer -->
+    <footer class="py-3 d-lg-block d-none pb-0">
+        <div class="container py-3">
+            <div class="row">
+                <div class="col-12 col-lg-3 mb-3">
+                    <div class="mb-3 mt-3 position-relative">
+                        <a href=""
+                            class="send-email d-inline-block rounded d-flex justify-content-center align-items-center position-absolute">
+                            <i class="bi bi-send-fill text-white"></i>
+                        </a>
+                        <input type="email" dir="rtl" class="form-control footer-input" id="email"
+                            placeholder="ایمیل خود را وارد کنید" name="email">
+                    </div>
+                    <div class="row py-3">
+                        <div class="col-6">
+                            <div class="rounded footer-img-box">
+                                <img src="images/footer1.png" class="footer-img img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="rounded footer-img-box">
+                                <img src="images/footer2.png" class="footer-img img-fluid" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <div class="mt-3" dir="rtl">
+                        <p class="footer-text text-white">پارک علم و فناوری ریاست جمهوری<br>انجمن بین المللی
+                            پارک های علم و فناوری</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <div>
+                        <div class="d-flex justify-content-between">
+                            <div class="footer-line mt-3 ms-3"></div>
+                            <span class="fs-5 text-white">لینک های مرتبط</span>
+                        </div>
+                        <ul class="list-unstyled py-3" dir="rtl">
+                            <li class="py-1"><a href="" class="text-decoration-none text-white fs-6 list-footer">صندوق
+                                    نوآوری و
+                                    شکوفایی</a></li>
+                            <li class="py-1"><a href=""
+                                    class="text-decoration-none text-white fs-6 list-footer">پژوهشگاه علم و
+                                    فناوری ریاست جمهوری</a></li>
+                            <li class="py-1"><a href="" class="text-decoration-none text-white fs-6 list-footer">معاونت
+                                    علمی و
+                                    فناوری ریاست جمهوری</a></li>
+                            <li class="py-1"><a href="" class="text-decoration-none text-white fs-6 list-footer">دانشگاه
+                                    صنعتی
+                                    شریف</a></li>
+                            <li class="py-1"><a href="" class="text-decoration-none text-white fs-6 list-footer">وزارت
+                                    علوم ،
+                                    تحقیقات و فناوری</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <div>
+                        <div class="d-flex justify-content-between">
+                            <div class="footer-line mt-3 ms-3"></div>
+                            <span class="fs-5 text-white">راه های ارتباطی</span>
+                        </div>
+                        <ul class="list-unstyled py-3 footer-list pb-0" dir="rtl">
+                            <li class="py-1">
+                                <address class="text-white fs-6 d-flex">
+                                    <i class="bi bi-geo-alt-fill fs-5 ps-2 footer-icon d-block"></i>
+                                    <span>آدرس: بیرجند، بلوار آیت ا.. مدرس، چهار راه سیلو، خیابان امام موسی صدر
+                                        شرقی، پارک علم و فناوری استان خراسان جنوبی</span>
+                                </address>
+                            </li>
+                            <li class="pt-">
+                                <address class="text-white fs-6">
+                                    <i class="bi bi-telephone fs-5 ps-2 footer-icon"></i>
+                                    <span>تلفن: 05632462121</span>
+                                </address>
+                            </li>
+                            <li class="pt-">
+                                <address class="text-white fs-6">
+                                    <i class="bi bi-printer fs-5 ps-2 footer-icon"></i>
+                                    <span>فکس: 05632462121</span>
+                                </address>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled d-flex justify-content-center">
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-instagram text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-telegram text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-google text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-linkedin text-white fs-5 footer-link-icon"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="py-3 d-lg-none d-block pb-0">
+        <div class="container py-3">
+            <div class="row d-flex flex-column-reverse">
+                <div class="col-12 col-lg-3 mb-3">
+                    <div class="mb-3 mt-3 position-relative">
+                        <a href=""
+                            class="send-email d-inline-block rounded d-flex justify-content-center align-items-center position-absolute">
+                            <i class="bi bi-send-fill text-white"></i>
+                        </a>
+                        <input type="email" dir="rtl" class="form-control footer-input" id="email"
+                            placeholder="ایمیل خود را وارد کنید" name="email">
+                    </div>
+                    <div class="row py-3 justify-content-center">
+                        <div class="col-5">
+                            <div class="rounded footer-img-box">
+                                <img src="images/footer1.png" class="footer-img img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-5">
+                            <div class="rounded footer-img-box">
+                                <img src="images/footer2.png" class="footer-img img-fluid" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <div>
+                        <div class="d-flex justify-content-end">
+                            <div class="footer-line mt-3 me-3"></div>
+                            <span class="fs-5 text-white">راه های ارتباطی</span>
+                        </div>
+                        <ul class="list-unstyled py-3 footer-list pb-0" dir="rtl">
+                            <li class="py-1">
+                                <address class="text-white fs-6 d-flex">
+                                    <i class="bi bi-geo-alt-fill fs-5 ps-2 footer-icon d-block"></i>
+                                    <span>آدرس: بیرجند، بلوار آیت ا.. مدرس، چهار راه سیلو، خیابان امام موسی صدر
+                                        شرقی، پارک علم و فناوری استان خراسان جنوبی</span>
+                                </address>
+                            </li>
+                            <li class="pt-">
+                                <address class="text-white fs-6">
+                                    <i class="bi bi-telephone fs-5 ps-2 footer-icon"></i>
+                                    <span>تلفن: 05632462121</span>
+                                </address>
+                            </li>
+                            <li class="pt-">
+                                <address class="text-white fs-6">
+                                    <i class="bi bi-printer fs-5 ps-2 footer-icon"></i>
+                                    <span>فکس: 05632462121</span>
+                                </address>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled d-flex justify-content-center">
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-instagram text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-telegram text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-google text-white fs-5 footer-link-icon"></i></a></li>
+                            <li class="px-2"><a href="" class=""><i
+                                        class="bi bi-linkedin text-white fs-5 footer-link-icon"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- end footer -->
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
